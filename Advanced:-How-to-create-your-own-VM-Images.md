@@ -1,4 +1,4 @@
-**Usually, you don't want to create your own VM images. however, if you want, you can follow the following steps:**
+>  Usually, you don't want to create your own VM images. however, if you want, you can follow the below steps.
 
 **The following steps need to do done once for each image you want to create:**
 
